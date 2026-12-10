@@ -59,7 +59,6 @@ module QuadCore_Reconfigurable_Top(
         .error_flag(Error_Pair_A),
         .retry_req(retry_A)
     );
-=
     Comparator_Unit Comp_B (
         .en(mode_sel),
         .in1(val_2), .in2(val_4),
@@ -68,10 +67,10 @@ module QuadCore_Reconfigurable_Top(
     );
 
     
-    assign Result_Core1 = alu_1;
-    assign Result_Core2 = alu_2;
-    assign Result_Core3 = alu_3;
-    assign Result_Core4 = alu_4;
+    assign Result_Core1 = val_1;
+    assign Result_Core2 = val_2;
+    assign Result_Core3 = val_3;
+    assign Result_Core4 = val_4;
     
     assign System_Retry_Active = retry_active_A | retry_active_B;
 

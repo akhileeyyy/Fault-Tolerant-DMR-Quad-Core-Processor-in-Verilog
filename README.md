@@ -88,7 +88,7 @@ vvp riscv_sim.vvp
 **CLI Flow (`xsim`)**
 ```bash
 xvlog rtl/core/*.v rtl/top/RISCV_Top.v rtl/dmr/*.v tb/system/QuadCore_TB.v
-xelab QuadCore_TB -s quad_sim
+xelab QuadCore_Reconfigurable_TB -timescale 1ns/1ps -s quad_sim
 xsim quad_sim -runall
 ```
 
